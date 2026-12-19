@@ -1,0 +1,5 @@
+# Core solvers use only the Python standard library (Python 3.10+).
+# Independent exploration + evaluation tooling:
+ortools>=9.10      # CP-SAT comparison solver (optional: the suite runs without it)
+matplotlib>=3.8    # benchmark plots and architecture diagram
+pytest>=8.0        # test suite

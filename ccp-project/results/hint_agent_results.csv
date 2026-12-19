@@ -1,0 +1,28 @@
+puzzle,grade,solved,steps,wrong_hints,lookahead_steps,rules_used
+gen-36c-s3600,easy,True,46,0,0,done=1; naked single=45
+gen-36c-s3601,easy,True,46,0,0,done=1; naked single=45
+gen-36c-s3602,easy,True,46,0,0,done=1; naked single=45
+gen-36c-s3603,easy,True,46,0,0,done=1; naked single=45
+gen-32c-s3200,easy,True,50,0,0,done=1; naked single=49
+gen-32c-s3201,easy,True,50,0,0,done=1; hidden single=2; naked single=47
+gen-32c-s3202,easy,True,50,0,0,done=1; naked single=49
+gen-32c-s3203,easy,True,50,0,0,done=1; hidden single=16; naked single=33
+gen-28c-s2800,easy,True,54,0,0,done=1; hidden single=14; naked single=39
+gen-28c-s2801,hard,True,57,0,1,csp look-ahead=1; done=1; hidden single=7; naked pair=1; naked single=45; pointing pair=2
+gen-28c-s2802,easy,True,54,0,0,done=1; hidden single=12; naked single=41
+gen-28c-s2803,easy,True,54,0,0,done=1; hidden single=15; naked single=38
+gen-25c-s2500,hard,True,63,0,2,csp look-ahead=2; done=1; hidden single=13; naked single=41; pointing pair=6
+gen-25c-s2501,easy,True,55,0,0,done=1; hidden single=18; naked single=36
+gen-25c-s2502,easy,True,57,0,0,done=1; hidden single=5; naked single=51
+gen-25c-s2503,easy,True,57,0,0,done=1; hidden single=21; naked single=35
+gen-23c-s2300,easy,True,59,0,0,done=1; naked single=58
+gen-23c-s2301,easy,True,58,0,0,done=1; hidden single=10; naked single=47
+gen-23c-s2302,easy,True,58,0,0,done=1; hidden single=12; naked single=45
+gen-23c-s2303,medium,True,60,0,0,done=1; hidden single=17; naked single=41; pointing pair=1
+gen-22c-s2200,hard,True,63,0,8,csp look-ahead=8; done=1; hidden single=8; naked pair=3; naked single=40; pointing pair=3
+gen-22c-s2201,hard,True,62,0,3,csp look-ahead=3; done=1; hidden single=11; naked pair=1; naked single=42; pointing pair=4
+gen-22c-s2202,easy,True,58,0,0,done=1; hidden single=21; naked single=36
+gen-22c-s2203,medium,True,61,0,0,done=1; hidden single=11; naked pair=1; naked single=46; pointing pair=2
+inkala-2012,hard,True,65,0,10,csp look-ahead=10; done=1; hidden single=12; naked pair=1; naked single=38; pointing pair=3
+known-17clue-a,medium,True,72,0,0,done=1; hidden single=9; naked single=55; pointing pair=7
+known-17clue-b,easy,True,65,0,0,done=1; hidden single=28; naked single=36
